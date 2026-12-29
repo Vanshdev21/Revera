@@ -33,3 +33,4 @@ There is no database and no secret key, so it deploys to Vercel as it is.
 - `robots: { index: false }` in `app/layout.tsx` hides the demo from Google. Remove it at launch.
 
 3D furniture and textures: [Poly Haven](https://polyhaven.com), CC0. Typeface: Mona Sans.
+# Spray-max
