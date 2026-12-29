@@ -1,0 +1,2 @@
+import {createRequire} from 'module';import fs from 'fs';const sharp=createRequire(import.meta.url)('sharp');const P='../public/';
+for(const f of fs.readdirSync('out/seq').filter(x=>x.endsWith('.png'))){const o=f.replace('png','webp');if(fs.existsSync(P+'seq/'+o)&&fs.existsSync(P+'seq-s/'+o))continue;const s=sharp('out/seq/'+f).flatten();await s.clone().webp({quality:70}).toFile(P+'seq/'+o);await s.clone().resize(960).webp({quality:66}).toFile(P+'seq-s/'+o)}
